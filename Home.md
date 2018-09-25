@@ -7,6 +7,6 @@
 * [Уровни висов](https://github.com/Toxcik3110/KPI_skala_training/wiki/Hangboard)
 * Уровни общей физической подготовки
 * Уровни скалолазных упражнений
-* Уровни тренировок скалолазной выносливости
+* [Уровни тренировок скалолазной выносливости](https://github.com/Toxcik3110/KPI_skala_training/wiki/Endurance)
 * Уровни тренировок скалолазной силовой выносливости
-* Уровни тренировок трасс на сложность
+* [Уровни тренировок трасс на сложность](https://github.com/Toxcik3110/KPI_skala_training/wiki/Traverse)
